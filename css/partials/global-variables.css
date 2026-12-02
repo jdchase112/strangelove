@@ -102,7 +102,11 @@
     --site-header-text-color: var(--strangelove-white);
 
     --site-footer-background-color: var(--strangelove-black);
+    --site-footer-gradient-color-1: var(--strangelove-secondary-background);
+    --site-footer-gradient-color-2: var(--strangelove-primary-background);
+    --site-footer-gradient-color-3: var(--strangelove-black);
     --site-footer-text-color: var(--text-color-0);
+    --site-footer-accent-color: var(--text-color-3);
 
     --site-hero-background-color: var(--strangelove-secondary-background);
     --site-hero-text-color: var(--text-color-0);

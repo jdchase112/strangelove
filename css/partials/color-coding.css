@@ -1,4 +1,4 @@
-/* HOME PAGE HEADER STYLING */
+/* HOME PAGE COLOR STYLING */
   
 .page-home {
   
@@ -19,10 +19,16 @@
         
     }
 
+    .site-footer {
+        --site-footer-gradient-color-1: #2D161C;
+        --site-footer-gradient-color-2: #1E0F13;
+        --site-footer-gradient-color-3: #10080A;
+        --site-footer-accent-color: var(--strangelove-light-pink);
+    }
 
 }
 
-/* SUB PAGE HEADER STYLING */
+/* SUB PAGE COLOR STYLING */
 
 .page-sub {
   
@@ -45,7 +51,7 @@
 
 }
 
-/* FILMS PAGE HEADER STYLING */
+/* FILMS PAGE COLOR STYLING */
 
 .page-films {
   
@@ -66,11 +72,18 @@
         
     }
 
+    .site-footer {
+        --site-footer-gradient-color-1: #00161D;
+        --site-footer-gradient-color-2: #000F13;
+        --site-footer-gradient-color-3: var(--strangelove-black);
+        --site-footer-accent-color: var(--strangelove-light-blue);
+    }
+
 
 }
 
 
-/* EVENTS PAGE HEADER STYLING */
+/* EVENTS PAGE COLOR STYLING */
 
 .page-events {
   
@@ -91,7 +104,16 @@
         
     }
 
+    .site-footer {
+        --site-footer-gradient-color-1: #363300;
+        --site-footer-gradient-color-2: #0E0D00;
+        --site-footer-gradient-color-3: var(--strangelove-black);
+        --site-footer-accent-color: #EEE490;
+    }
+
 }
+
+/* NAV COLOR STYLING */
 
 header {
 

@@ -4,16 +4,36 @@ class siteFooter extends HTMLElement {
       
     <!-- COMPONENT MARKUP GOES HERE -->
     <footer class="site-footer">
-        <div class="container-1200">
-            <img src="media/strangelove-logo.svg" width="600px" height="50">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="#">Films</a></li>
-                <li><a href="#">Events</a></li>
-                <li><a href="#">Journal</a></li>
-            </ul>
-        </div>
-    </footer>
+            <div class="container-1400">
+                <div class="footer-split">
+                    <div class="footer-content">
+                        <div class="contact">
+                            <div class="footer-eyebrow">Contact</div>
+                            <ul class="footer-info">
+                                <address>(702) 564–9963</address>
+                                <address>strangelove@cinema.com</address>
+                            </ul>
+                        </div>
+                        <div class="address">
+                            <div class="footer-eyebrow">Address</div>
+                            <ul class="footer-info">
+                                <address>1974 N Aliante Pkwy
+                                    </br>
+                                    North Las Vegas, NV 89084</address>
+                            </ul>
+                        </div>
+                    </div>
+                    <ul class="footer-nav">
+                        <li class="footer-nav-link"><a href="index.html">Home</a></li>
+                        <li class="footer-nav-link"><a href="films.html">Films</a></li>
+                        <li class="footer-nav-link"><a href="events.html">Events</a></li>
+                        <li class="footer-nav-link"><a href="#">Journal</a></li>
+                    </ul>
+                </div>
+                <hr>
+                <img src="media/strangelove-logo.svg" width="1400px">
+            </div>
+        </footer>
       
     `;
 
