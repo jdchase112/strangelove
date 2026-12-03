@@ -807,12 +807,21 @@ section {
   @media ( width <= 768px ) {
 
     .movie-sub-card {
-      max-width: 140px;
+    flex: 0 0 clamp(140px, 32vw, 220px);
+    max-width: none;
+    }
+
+    .movie-sub-card img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      display: block;
     }
 
     .row {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 1em;
     }
 
