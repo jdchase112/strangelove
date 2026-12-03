@@ -1,3 +1,5 @@
+// Native cross-document view transitions are enabled via CSS:
+// @view-transition { navigation: auto; }
 (() => {
     const supported =
         typeof document.startViewTransition === 'function' ||
@@ -13,34 +15,63 @@
         return;
     }
 
-    // Track the exact clicked poster (even inside cloned Swiper slides)
-    let clickedPoster = null;
+    let clickedCard = null;
 
+    const applyBoogieNightsNames = (card) => {
+        if (!card) return;
+        card.style.viewTransitionName = 'boogie-nights-card';
+        const posterBorder = card.querySelector('.poster-border');
+        if (posterBorder) {
+            posterBorder.style.viewTransitionName = 'boogie-nights-poster';
+        }
+    };
+
+    const clearBoogieNightsNames = () => {
+        document
+            .querySelectorAll('.movie-card, .movie-card .poster-border')
+            .forEach((el) => {
+                el.style.viewTransitionName = '';
+            });
+        clickedCard = null;
+    };
+
+    // Track the exact clicked slide (even among cloned Swiper slides)
     document.addEventListener('click', (event) => {
         const link = event.target.closest('a[href*="boogienights.html"]');
         if (link) {
-            clickedPoster = link.querySelector('.boogie-nights-poster');
+            clickedCard = link.closest('.movie-card');
         }
     });
 
+    // Outgoing page snapshot (index.html -> boogienights.html)
     window.addEventListener('pageswap', (event) => {
         if (!event.viewTransition) return;
 
-        // If user clicked a Boogie Nights card on index.html, tag only that instance
-        if (clickedPoster) {
-            clickedPoster.style.viewTransitionName = 'boogie-nights';
+        if (clickedCard) {
+            applyBoogieNightsNames(clickedCard);
         }
     });
 
+    // Incoming page snapshot (handles both forward cleanup and backward return morph)
     window.addEventListener('pagereveal', (event) => {
         if (!event.viewTransition) return;
 
-        // Clean up inline transition names after the snapshot finishes
+        // If returning to index.html from boogienights.html, tag the first visible slide
+        const fromUrl = event.activation?.from?.url || document.referrer || '';
+        if (
+            document.body.classList.contains('page-home') &&
+            fromUrl.includes('boogienights.html')
+        ) {
+            const visibleSlide =
+                document.querySelector('.swiper-slide-active.boogie-nights') ||
+                document.querySelector('.swiper-slide-visible.boogie-nights') ||
+                document.querySelector('.movie-card.boogie-nights');
+
+            applyBoogieNightsNames(visibleSlide);
+        }
+
         event.viewTransition.finished.finally(() => {
-            document.querySelectorAll('.boogie-nights-poster').forEach((img) => {
-                img.style.viewTransitionName = '';
-            });
-            clickedPoster = null;
+            clearBoogieNightsNames();
         });
     });
 })();

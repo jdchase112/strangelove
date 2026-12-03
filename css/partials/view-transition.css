@@ -12,21 +12,26 @@
 }
 
 .header {
-    view-transition-name: site-header;
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    padding: 1em;
-    z-index: 10;
+  view-transition-name: site-header;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1em;
+  z-index: 10;
 }
 
 .hero {
-    view-transition-name: hero;
+  view-transition-name: hero;
 }
 
-.page-sub .boogie-nights-poster {
-    view-transition-name: boogie-nights;
+/* Subpage static transition targets (home page targets are assigned dynamically on click/reveal) */
+.page-sub .movie-sub-card {
+  view-transition-name: boogie-nights-card;
+}
+
+.page-sub .movie-sub-card .poster-border {
+  view-transition-name: boogie-nights-poster;
 }
 
 /* View transition animations */
@@ -37,23 +42,23 @@
 }
 
 ::view-transition-group(hero),
-::view-transition-group(boogie-nights),
-::view-transition-group(site-header) {
+::view-transition-group(site-header),
+::view-transition-group(boogie-nights-card),
+::view-transition-group(boogie-nights-poster) {
   animation-duration: var(--transition-duration);
   animation-timing-function: var(--transition-ease);
 }
 
 ::view-transition-old(hero),
-::view-transition-new(hero) {
-  height: 100%;
-  overflow: clip;
-}
-
-::view-transition-old(boogie-nights),
-::view-transition-new(boogie-nights) {
+::view-transition-new(hero),
+::view-transition-old(boogie-nights-card),
+::view-transition-new(boogie-nights-card),
+::view-transition-old(boogie-nights-poster),
+::view-transition-new(boogie-nights-poster) {
   height: 100%;
   width: 100%;
   object-fit: cover;
+  overflow: clip;
 }
 
 @media (prefers-reduced-motion: reduce) {
