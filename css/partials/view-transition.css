@@ -25,7 +25,7 @@
     view-transition-name: hero;
 }
 
-&.boogie-nights {
+.boogie-nights-poster {
     view-transition-name: boogie-nights;
 }
 
@@ -47,6 +47,13 @@
 ::view-transition-new(hero) {
   height: 100%;
   overflow: clip;
+}
+
+::view-transition-old(boogie-nights),
+::view-transition-new(boogie-nights) {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
 }
 
 @media (prefers-reduced-motion: reduce) {

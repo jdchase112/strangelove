@@ -297,9 +297,9 @@
   background-color: var(--site-footer-background-color, white);
   padding-block: clamp(3em, 10vw, 4.5em);
   padding-inline: 0.5em;
-  border-top: 2.5px solid var(--site-footer-accent-color, black);
+  border-top: 3px solid var(--strangelove-secondary-background, black);
 
-  background-image: linear-gradient(180deg, var(--site-footer-gradient-color-1) 0%, var(--site-footer-gradient-color-2) 50%, var(--site-footer-gradient-color-3) 75%);
+  background-image: linear-gradient(180deg, var(--site-footer-gradient-color-1) 25%, var(--site-footer-gradient-color-2) 100%);
 
   ul {
     list-style: none;
@@ -392,7 +392,7 @@
   }
 
   hr {
-    border-top: 2px solid var(--site-footer-accent-color);
+    border-top: 2px solid var(--site-footer-accent-color, black);
     margin-block: clamp(1em, 5vw, 2em);
     margin-block-start: clamp(1.5em, 5vw, 3em);
   }

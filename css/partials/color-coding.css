@@ -20,10 +20,9 @@
     }
 
     .site-footer {
-        --site-footer-gradient-color-1: #2D161C;
-        --site-footer-gradient-color-2: #1E0F13;
-        --site-footer-gradient-color-3: #10080A;
-        --site-footer-accent-color: var(--strangelove-light-pink);
+        --site-footer-gradient-color-1: var(--strangelove-black);
+        --site-footer-gradient-color-2: var(--strangelove-secondary-background);
+        --site-footer-accent-color: var(--text-color-3);
     }
 
 }
@@ -73,9 +72,8 @@
     }
 
     .site-footer {
-        --site-footer-gradient-color-1: #00161D;
-        --site-footer-gradient-color-2: #000F13;
-        --site-footer-gradient-color-3: var(--strangelove-black);
+        --site-footer-gradient-color-1: var(--strangelove-black);
+        --site-footer-gradient-color-2: #001e27;
         --site-footer-accent-color: var(--strangelove-light-blue);
     }
 
@@ -105,9 +103,8 @@
     }
 
     .site-footer {
-        --site-footer-gradient-color-1: #363300;
-        --site-footer-gradient-color-2: #0E0D00;
-        --site-footer-gradient-color-3: var(--strangelove-black);
+        --site-footer-gradient-color-1: var(--strangelove-black);
+        --site-footer-gradient-color-2: #363300;
         --site-footer-accent-color: #EEE490;
     }
 
