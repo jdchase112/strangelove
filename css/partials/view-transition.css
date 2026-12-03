@@ -7,7 +7,7 @@
 }
 
 :root {
-  --transition-duration: 350ms;
+  --transition-duration: 200ms;
   --transition-ease: ease-in-out;
 }
 

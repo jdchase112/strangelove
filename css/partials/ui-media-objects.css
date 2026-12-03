@@ -76,19 +76,24 @@
     padding-bottom: 1em;
 
     img {
-        height: 100%;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2 / 3;
         object-fit: cover;
         object-position: center;
+        display: block;
     }
 
     .card-border {
-        height: 100%;
+        height: auto;
+        aspect-ratio: 2 / 3;
     }
 
     .row {
         margin: 0;
         padding: 0;
         gap: 1.5em;
+        align-items: flex-start;
 
         @media (width <= 768px) {
             gap: 0.5em;
@@ -144,11 +149,19 @@
 
         .row .row {
             display: flex;
+            align-items: flex-start;
             gap: 1.25em;
         }
 
         .row .row > *:first-child {
+            flex: 0 0 140px;
+            width: 140px;
             max-width: 140px;
+        }
+
+        .row .row > *:last-child {
+            flex: 1 1 0;
+            min-width: 0;
         }
 
     }
