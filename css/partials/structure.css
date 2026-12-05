@@ -523,7 +523,10 @@ section {
 
 /* EVENTS PREVIEW SECTION STYLING */
 .events-preview {
-    position: relative;
+  position: relative;
+  a {
+    text-decoration: none;
+  }
 }
 
 .events-mask {
