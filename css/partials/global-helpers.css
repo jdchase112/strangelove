@@ -135,3 +135,35 @@ hr {
     justify-content: space-between;
     align-items: baseline;
 }
+
+/* IMAGE SWAP */
+.image-swap {
+  position: relative;
+  display: inline-block;
+}
+
+.image-swap img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 0.15s ease, transform 0.15s ease-out;;
+}
+
+.image-swap .img-hover {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.image-swap:hover::after {
+  inset: 0;
+  border-style: solid;
+  border-width: 2px;
+  border-color: var(--text-color-2,);
+  box-shadow: inset 0 0 15px 0 rgb(from var(--text-color-3,) r g b / 0.25);
+}
+
+.image-swap:hover .img-hover {
+  opacity: 1;
+  transform: scale(1.02);
+}

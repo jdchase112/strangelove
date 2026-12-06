@@ -3,7 +3,7 @@
 ------------------------ */
 
 /* JOURNAL PREVIEW CARD */
-.journal-preview-card {
+.journal-preview {
     margin: 0;
     padding: 0;
     padding-bottom: 1em;
@@ -29,6 +29,7 @@
 
     .card-border {
         max-height: 100%;
+        overflow: hidden;
         /* max-width: 440px; */
     }
 

@@ -414,7 +414,7 @@
 }
 
 /* SPOTLIGHT CARD */
-.spotlight-card {
+.spotlight {
     margin: 0;
     padding: 0;
     padding-bottom: clamp(2em, 6vw, 6em);
