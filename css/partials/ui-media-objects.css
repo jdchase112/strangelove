@@ -223,13 +223,22 @@
 
 .event-object {
 
+    .event-card {
+        padding-block: clamp(0.5em, 3vw, 1.5em);
+    }
+
+    .event-schedule-list {
+        margin-block-end: 0;
+    }
+
     h2 {
         font-family: var(--sans-serif);
         font-weight: 600;
-        font-size: 2.5em;
+        font-size: clamp(1.25em, 3vw, 2.5em);
         color: var(--text-color-2);
-        margin-block-start: 0.25em;
+        margin-block-start: clamp(0em, 3vw, 0.25em);
         margin-block-end: 0em;
+        text-wrap: balance;
     }
 
     .col-5 {
@@ -245,15 +254,21 @@
     .col-5 h2 {
         font-family: var(--sans-serif);
         font-weight: 600;
-        font-size: 2.5em;
+        font-size: clamp(1.25em, 3vw, 2.5em);
         color: var(--text-color-2);
         margin-block-start: 0em;
         margin-block-end: 0.5em;
+
+        @media (width <= 768px) {
+            margin-block-start: 1em;
+            margin-block-end: clamp(0em, 3vw, 0.75em);
+        }
     }
 
     .row {
         padding: 0;
-        margin-block: 1.75em;
+        margin-block-start: clamp(0.75em, 3vw, 1.75em);
+        margin-block-end: 0;
         gap: clamp(1em, 3vw, 2em);
 
         @media (width <= 768px) {
@@ -277,6 +292,7 @@
     p {
         line-height: 1.5;
         margin-block-start: 0;
+        font-size: clamp(0.8em, 1vw, 1em);
     }
 
     strong {
@@ -292,7 +308,7 @@
             display: flex;
             flex: 1;
             justify-content: center;
-            font-size: 1.25em;
+            font-size: clamp(0.85em, 2vw, 1.25em);
         }
     }
 
@@ -308,8 +324,8 @@
 
 .events {
     hr {
-        margin-block-start: 4.5em;
-        margin-block-end: 5em;
+        margin-block-start: clamp(2.75em, 5vw, 8em);
+        margin-block-end: clamp(2em, 5vw, 3em);
         border: none;
         border-top: 2px solid var(--strangelove-gray);
     }
