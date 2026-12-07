@@ -110,47 +110,86 @@
 
 }
 
+/* JOURNAL PAGE COLOR STYLING */
+
+.page-journal {
+  
+    .site-logo {
+
+        svg {
+            fill: var(--strangelove-light-red);
+            transition: fill 0.3s ease-in-out;
+        }
+
+    }
+
+    .site-logo:hover {
+
+        svg {
+            fill: var(--strangelove-white);
+        }
+        
+    }
+
+    .site-footer {
+        --site-footer-gradient-color-1: var(--strangelove-black);
+        --site-footer-gradient-color-2: #2E0000;
+        --site-footer-accent-color: #E9ACB1;
+    }
+
+}
+
 /* NAV COLOR STYLING */
 
-header {
 
-    .home-nav-link {
+.home-nav-link {
 
-        a {
-            color: var(--strangelove-white, black);
-            transition: color 0.1s ease-in-out;
-        }
-
-        a:hover {
-            color: var(--strangelove-light-pink);
-        }
-        
+    a {
+        color: var(--strangelove-white, black);
+        transition: color 0.1s ease-in-out;
     }
 
-    .films-nav-link {
+    a:hover {
+        color: var(--strangelove-light-pink);
+    }
+    
+}
 
-        a {
-            color: var(--strangelove-white, black);
-            transition: color 0.1s ease-in-out;
-        }
+.films-nav-link {
 
-        a:hover {
-            color: var(--strangelove-light-blue);
-        }
-        
+    a {
+        color: var(--strangelove-white, black);
+        transition: color 0.1s ease-in-out;
     }
 
-    .events-nav-link {
+    a:hover {
+        color: var(--strangelove-light-blue);
+    }
+    
+}
 
-        a {
-            color: var(--strangelove-white, black);
-            transition: color 0.1s ease-in-out;
-        }
+.events-nav-link {
 
-        a:hover {
-            color: var(--strangelove-light-yellow);
-        }
-        
+    a {
+        color: var(--strangelove-white, black);
+        transition: color 0.1s ease-in-out;
     }
 
+    a:hover {
+        color: var(--strangelove-light-yellow);
+    }
+    
+}
+
+.journal-nav-link {
+
+    a {
+        color: var(--strangelove-white, black);
+        transition: color 0.1s ease-in-out;
+    }
+
+    a:hover {
+        color: var(--strangelove-light-red);
+    }
+    
 }

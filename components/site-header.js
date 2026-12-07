@@ -24,6 +24,7 @@ class siteHeader extends HTMLElement {
                 <li class="home-nav-link"><a href="index.html" >Home</a></li>
                 <li class="films-nav-link"><a href="films.html">Films</a></li>
                 <li class="events-nav-link"><a href="events.html">Events</a></li>
+                <li class="journal-nav-link"><a href="journal.html">Journal</a></li>
             </ul>
         </nav>
     </header>

@@ -24,10 +24,10 @@ class siteFooter extends HTMLElement {
                         </div>
                     </div>
                     <ul class="footer-nav">
-                        <li class="footer-nav-link"><a href="index.html">Home</a></li>
-                        <li class="footer-nav-link"><a href="films.html">Films</a></li>
-                        <li class="footer-nav-link"><a href="events.html">Events</a></li>
-                        <li class="footer-nav-link"><a href="#">Journal</a></li>
+                        <li class="footer-nav-link home-nav-link"><a href="index.html">Home</a></li>
+                        <li class="footer-nav-link films-nav-link"><a href="films.html">Films</a></li>
+                        <li class="footer-nav-link events-nav-link"><a href="events.html">Events</a></li>
+                        <li class="footer-nav-link journal-nav-link"><a href="journal.html">Journal</a></li>
                     </ul>
                 </div>
                 <hr>
