@@ -109,6 +109,7 @@
 
     --site-hero-background-color: var(--strangelove-secondary-background);
     --site-hero-text-color: var(--text-color-0);
+    --site-hero-video-height: clamp(70svh, 80vw, 105svh);
 
     --sitenav-drawer-menu-background-color: #eee;
     --sitenav-drawer-menu-text-color: #000;
