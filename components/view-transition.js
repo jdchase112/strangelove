@@ -1,5 +1,3 @@
-// Native cross-document view transitions are enabled via CSS:
-// @view-transition { navigation: auto; }
 (() => {
     const supported =
         typeof document.startViewTransition === 'function' ||
@@ -35,7 +33,6 @@
         clickedCard = null;
     };
 
-    // Track the exact clicked slide (even among cloned Swiper slides)
     document.addEventListener('click', (event) => {
         const link = event.target.closest('a[href*="boogienights.html"]');
         if (link) {
@@ -43,7 +40,6 @@
         }
     });
 
-    // Outgoing page snapshot (index.html -> boogienights.html)
     window.addEventListener('pageswap', (event) => {
         if (!event.viewTransition) return;
 
@@ -52,11 +48,9 @@
         }
     });
 
-    // Incoming page snapshot (handles both forward cleanup and backward return morph)
     window.addEventListener('pagereveal', (event) => {
         if (!event.viewTransition) return;
 
-        // If returning to index.html from boogienights.html, tag the first visible slide
         const fromUrl = event.activation?.from?.url || document.referrer || '';
         if (
             document.body.classList.contains('page-home') &&
