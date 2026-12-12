@@ -137,7 +137,7 @@ document.querySelectorAll('.movie-sub-card').forEach((card) => {
 });
 
 // RANDOMIZE SUB-PAGE HERO IMAGE
-document.querySelector('img[src*="sub-hero"]').src = `media/sub-hero${localStorage.h = [1, 2, 3, 4, 5].filter(n => n != localStorage.h)[Math.floor(Math.random() * 4)]}.png`;
+document.querySelector('img[src*="sub-hero"]').src = `media/sub-hero${localStorage.h = [1, 2, 3, 4, 5, 6, 7].filter(n => n != localStorage.h)[Math.floor(Math.random() * 6)]}.png`;
 
 // REMOVE SPLASH DELAY
 // setTimeout(() => {
