@@ -39,10 +39,28 @@
         gap: 1.5em;
     }
 
+    .caption {
+            font-size: clamp(0.7em, 2vw, 0.8em);
+            margin-top: 0.75em;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
     .journal-preview-eyebrow {
         font-family: var(--condensed);
         color: var(--text-color-4);
         font-size: clamp(0.8em, 2vw, 1em);
+        align-items: center;
+        display: flex;
+        justify-content: start;
+        gap: 0.45em;
+
+        img {
+            object-fit: contain;
+            width: clamp(10px, 5vw, 15px);
+            height: clamp(10px, 5vw, 15px);
+        }
+
     }
 
     .journal-preview-heading {

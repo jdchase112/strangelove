@@ -1090,6 +1090,15 @@ section {
         font-family: var(--condensed);
         color: var(--text-color-4);
         font-size: clamp(1.125em, 2vw, 1.25em);
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        gap: 0.35em;
+
+        img {
+          width: clamp(15px, 5vw, 20px);
+        }
+
     }
 
     .journal-heading {
@@ -1123,11 +1132,19 @@ section {
           font-family: var(--condensed);
           color: var(--text-color-4);
           font-size: clamp(0.8em, 2vw, 1em);
+          align-items: center;
+          display: flex;
+          justify-content: start;
+          gap: 0.45em;
+
+          img {
+          width: clamp(10px, 5vw, 15px);
+          }
       }
 
       .journal-heading {
           font-weight: 500;
-          font-size: clamp(1.125em, 3vw, 1.75em);
+          font-size: clamp(1.0675em, 3vw, 1.75em);
           letter-spacing: -0.025em;
           color: var(--text-color-1);
           margin-bottom: 0;
@@ -1161,7 +1178,15 @@ section {
       .journal-eyebrow {
           font-family: var(--condensed);
           color: var(--text-color-4);
-          font-size: clamp(0.8em, 2vw, 1em);
+          font-size: clamp(0.80em, 1.5vw, 1em);
+          align-items: center;
+          display: flex;
+          justify-content: start;
+          gap: 0.45em;
+
+          img {
+          width: clamp(10px, 5vw, 15px);
+          }
       }
 
       .journal-heading {
@@ -1187,9 +1212,16 @@ section {
       }
 
       .highlight {
-        color: var(--strangelove-light-pink);
+        color: var(--text-color-3);
       }
 
+    }
+
+    .caption {
+      font-size: clamp(0.7em, 2vw, 0.8em);
+      margin-top: 0.65em;
+      margin-bottom: 0;
+      padding-bottom: 0;
     }
 
 }
