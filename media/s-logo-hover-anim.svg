@@ -448,21 +448,29 @@
 <rect width="1000" height="196" fill="white" />
 </clipPath>
 </defs>
-<script>
+<script><![CDATA[
   const svg = document.documentElement;
+  const DURATION = 600;
 
-  svg.addEventListener('mouseenter', () =&gt; {
-    document.getAnimations().forEach(a =&gt; {
-      a.playbackRate = 1;
+  svg.addEventListener('mouseenter', () => {
+    document.getAnimations().forEach(a => {
+      if (a.currentTime === null || a.currentTime < 0) {
+        a.currentTime = 0;
+      }
+      a.updatePlaybackRate(1);
       a.play();
     });
   });
 
-  svg.addEventListener('mouseleave', () =&gt; {
-    document.getAnimations().forEach(a =&gt; {
-      a.playbackRate = -1;
+  svg.addEventListener('mouseleave', () => {
+    document.getAnimations().forEach(a => {
+      // Pin to the end frame if already finished so it never flashes Frame 1
+      if (a.playState === 'finished' || a.currentTime === null || a.currentTime > DURATION) {
+        a.currentTime = DURATION;
+      }
+      a.updatePlaybackRate(-1);
       a.play();
     });
   });
-</script>
+]]></script>
 </svg>
