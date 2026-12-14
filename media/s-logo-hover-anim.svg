@@ -1,0 +1,468 @@
+<svg width="1000" height="196" viewBox="0 0 1000 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style>
+@keyframes kf_Vector_transform_0 {
+  0% {
+    transform: translateX(882.332px) translateY(49.14px) translateX(-830.604px) translateY(0px);
+  }
+  9.29% {
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateX(882.332px) translateY(49.14px) translateX(-830.604px) translateY(0px);
+  }
+  100% {
+    transform: translateX(882.332px) translateY(49.14px) translateX(0px) translateY(0px);
+  }
+}
+@keyframes kf_Vector_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  28.72% {
+    animation-timing-function: ease-in-out;
+    opacity: 0;
+  }
+  69.22% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+#Vector {
+  transform-origin: 0 0;
+  animation:
+    kf_Vector_transform_0 0.6s linear 1 both paused,
+    kf_Vector_opacity_0 0.6s linear 1 both paused;
+}
+@keyframes kf_Vector_2_transform_0 {
+  0% {
+    transform: translateX(789.512px) translateY(49.152px) translateX(-749.105px) translateY(0px);
+  }
+  6.15% {
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateX(789.512px) translateY(49.152px) translateX(-749.105px) translateY(0px);
+  }
+  96.87% {
+    transform: translateX(789.512px) translateY(49.152px) translateX(0px) translateY(0px);
+  }
+  100% {
+    transform: translateX(789.512px) translateY(49.152px) translateX(0px) translateY(0px);
+  }
+}
+@keyframes kf_Vector_2_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  25.59% {
+    animation-timing-function: ease-in-out;
+    opacity: 0;
+  }
+  66.09% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+#Vector_2 {
+  transform-origin: 0 0;
+  animation:
+    kf_Vector_2_transform_0 0.6s linear 1 both paused,
+    kf_Vector_2_opacity_0 0.6s linear 1 both paused;
+}
+@keyframes kf_Vector_3_transform_0 {
+  0% {
+    transform: translateX(704.805px) translateY(46.871px) translateX(-664.042px) translateY(0px);
+  }
+  3.02% {
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateX(704.805px) translateY(46.871px) translateX(-664.042px) translateY(0px);
+  }
+  93.74% {
+    transform: translateX(704.805px) translateY(46.871px) translateX(0px) translateY(0px);
+  }
+  100% {
+    transform: translateX(704.805px) translateY(46.871px) translateX(0px) translateY(0px);
+  }
+}
+@keyframes kf_Vector_3_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  22.46% {
+    animation-timing-function: ease-in-out;
+    opacity: 0;
+  }
+  62.96% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+#Vector_3 {
+  transform-origin: 0 0;
+  animation:
+    kf_Vector_3_transform_0 0.6s linear 1 both paused,
+    kf_Vector_3_opacity_0 0.6s linear 1 both paused;
+}
+@keyframes kf_Vector_4_transform_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateX(644.781px) translateY(49.14px) translateX(-592.393px) translateY(0px);
+  }
+  90.6% {
+    transform: translateX(644.781px) translateY(49.14px) translateX(0px) translateY(0px);
+  }
+  100% {
+    transform: translateX(644.781px) translateY(49.14px) translateX(0px) translateY(0px);
+  }
+}
+@keyframes kf_Vector_4_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.33% {
+    animation-timing-function: ease-in-out;
+    opacity: 0;
+  }
+  59.83% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+#Vector_4 {
+  transform-origin: 0 0;
+  animation:
+    kf_Vector_4_transform_0 0.6s linear 1 both paused,
+    kf_Vector_4_opacity_0 0.6s linear 1 both paused;
+}
+@keyframes kf_Vector_5_transform_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateX(569.48px) translateY(49.14px) translateX(-517.75px) translateY(0px);
+  }
+  87.47% {
+    transform: translateX(569.48px) translateY(49.14px) translateX(0px) translateY(0px);
+  }
+  100% {
+    transform: translateX(569.48px) translateY(49.14px) translateX(0px) translateY(0px);
+  }
+}
+@keyframes kf_Vector_5_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.2% {
+    animation-timing-function: ease-in-out;
+    opacity: 0;
+  }
+  56.69% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+#Vector_5 {
+  transform-origin: 0 0;
+  animation:
+    kf_Vector_5_transform_0 0.6s linear 1 both paused,
+    kf_Vector_5_opacity_0 0.6s linear 1 both paused;
+}
+@keyframes kf_Vector_6_transform_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateX(476.652px) translateY(46.871px) translateX(-434.266px) translateY(0px);
+  }
+  84.34% {
+    transform: translateX(476.652px) translateY(46.871px) translateX(0px) translateY(0px);
+  }
+  100% {
+    transform: translateX(476.652px) translateY(46.871px) translateX(0px) translateY(0px);
+  }
+}
+@keyframes kf_Vector_6_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  13.07% {
+    animation-timing-function: ease-in-out;
+    opacity: 0;
+  }
+  53.56% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+#Vector_6 {
+  transform-origin: 0 0;
+  animation:
+    kf_Vector_6_transform_0 0.6s linear 1 both paused,
+    kf_Vector_6_opacity_0 0.6s linear 1 both paused;
+}
+@keyframes kf_Vector_7_transform_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateX(387.977px) translateY(49.14px) translateX(-344.041px) translateY(0px);
+  }
+  81.21% {
+    transform: translateX(387.977px) translateY(49.14px) translateX(0px) translateY(0px);
+  }
+  100% {
+    transform: translateX(387.977px) translateY(49.14px) translateX(0px) translateY(0px);
+  }
+}
+@keyframes kf_Vector_7_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.93% {
+    animation-timing-function: ease-in-out;
+    opacity: 0;
+  }
+  50.43% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+#Vector_7 {
+  transform-origin: 0 0;
+  animation:
+    kf_Vector_7_transform_0 0.6s linear 1 both paused,
+    kf_Vector_7_opacity_0 0.6s linear 1 both paused;
+}
+@keyframes kf_Vector_8_transform_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateX(289.125px) translateY(49.152px) translateX(-251.74px) translateY(0px);
+  }
+  78.08% {
+    transform: translateX(289.125px) translateY(49.152px) translateX(0px) translateY(0px);
+  }
+  100% {
+    transform: translateX(289.125px) translateY(49.152px) translateX(0px) translateY(0px);
+  }
+}
+@keyframes kf_Vector_8_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  6.8% {
+    animation-timing-function: ease-in-out;
+    opacity: 0;
+  }
+  47.3% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+#Vector_8 {
+  transform-origin: 0 0;
+  animation:
+    kf_Vector_8_transform_0 0.6s linear 1 both paused,
+    kf_Vector_8_opacity_0 0.6s linear 1 both paused;
+}
+@keyframes kf_Vector_9_transform_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateX(205.438px) translateY(49.14px) translateX(-163.052px) translateY(0px);
+  }
+  74.95% {
+    transform: translateX(205.438px) translateY(49.14px) translateX(0px) translateY(0px);
+  }
+  100% {
+    transform: translateX(205.438px) translateY(49.14px) translateX(0px) translateY(0px);
+  }
+}
+@keyframes kf_Vector_9_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  3.67% {
+    animation-timing-function: ease-in-out;
+    opacity: 0;
+  }
+  44.17% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+#Vector_9 {
+  transform-origin: 0 0;
+  animation:
+    kf_Vector_9_transform_0 0.6s linear 1 both paused,
+    kf_Vector_9_opacity_0 0.6s linear 1 both paused;
+}
+@keyframes kf_Vector_10_transform_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateX(120px) translateY(49.141px) translateX(-77.77px) translateY(0px);
+  }
+  71.81% {
+    transform: translateX(120px) translateY(49.141px) translateX(0px) translateY(0px);
+  }
+  100% {
+    transform: translateX(120px) translateY(49.141px) translateX(0px) translateY(0px);
+  }
+}
+@keyframes kf_Vector_10_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  0.54% {
+    animation-timing-function: ease-in-out;
+    opacity: 0;
+  }
+  41.04% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+#Vector_10 {
+  transform-origin: 0 0;
+  animation:
+    kf_Vector_10_transform_0 0.6s linear 1 both paused,
+    kf_Vector_10_opacity_0 0.6s linear 1 both paused;
+}
+@keyframes kf_Right_transform_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.13, 0.966, 0.251, 0.999);
+    transform: translateX(977px) translateX(-813px) translateY(0px);
+  }
+  84.23% {
+    transform: translateX(977px) translateX(0px) translateY(0px);
+  }
+  100% {
+    transform: translateX(977px) translateX(0px) translateY(0px);
+  }
+}
+#Right {
+  transform-origin: 0 0;
+  animation: kf_Right_transform_0 0.6s linear 1 both paused;
+}
+@keyframes kf_Left_transform_0 {
+  0% {
+    transform: translateX(0px) translateY(0px);
+  }
+  0.75% {
+    transform: translateX(0px) translateY(0px);
+  }
+  100% {
+    transform: translateX(0px) translateY(0px);
+  }
+}
+#Left {
+  transform-origin: 0 0;
+  animation: kf_Left_transform_0 0.6s linear 1 both paused;
+}
+@keyframes kf_Bottom_transform_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.13, 0.966, 0.251, 0.999);
+    transform: translateX(187px) translateY(173px) translateX(0px) translateY(0px) translate(-187px, 0px) scaleX(1) scaleY(1) translate(187px, 0px) rotate(1.571rad) skewX(0rad);
+  }
+  84.23% {
+    transform: translateX(187px) translateY(173px) translateX(0px) translateY(0px) translate(-187px, 0px) scaleX(5.348) scaleY(1) translate(187px, 0px) rotate(1.571rad) skewX(0rad);
+  }
+  100% {
+    transform: translateX(187px) translateY(173px) translateX(0px) translateY(0px) translate(-187px, 0px) scaleX(5.348) scaleY(1) translate(187px, 0px) rotate(1.571rad) skewX(0rad);
+  }
+}
+#Bottom {
+  transform-origin: 0 0;
+  animation: kf_Bottom_transform_0 0.6s linear 1 both paused;
+}
+@keyframes kf_Top_transform_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.13, 0.966, 0.251, 0.999);
+    transform: translateX(187px) translateX(0px) translateY(0px) translate(-187px, 0px) scaleX(1) scaleY(1) translate(187px, 0px) rotate(1.571rad) skewX(0rad);
+  }
+  84.23% {
+    transform: translateX(187px) translateX(0px) translateY(0px) translate(-187px, 0px) scaleX(5.348) scaleY(1) translate(187px, 0px) rotate(1.571rad) skewX(0rad);
+  }
+  100% {
+    transform: translateX(187px) translateX(0px) translateY(0px) translate(-187px, 0px) scaleX(5.348) scaleY(1) translate(187px, 0px) rotate(1.571rad) skewX(0rad);
+  }
+}
+#Top {
+  transform-origin: 0 0;
+  animation: kf_Top_transform_0 0.6s linear 1 both paused;
+}
+</style>
+<a href="../index.html" target="_top">
+<g id="Strangelove_SVG_Logo_Animation" clip-path="url(#clip0_5364_774)">
+<g id="Strangelove_Logo">
+<path id="Vector" transform="translate(882.332 49.1396)" d="M0 0H77.5152V24.8794H34.8636V39.6028H70.8993V64.1867H34.8636V81.3282H77.5152V106.208H0V0Z" fill="white" />
+<path id="Vector_2" transform="translate(789.512 49.1523)" d="M28.2477 106.208L0 0H36.179L52.7968 73.2814L69.2713 0H100.163L71.9151 106.208H28.2348H28.2477Z" fill="white" />
+<path id="Vector_3" transform="translate(704.805 46.8711)" d="M0 55.5353V55.2264C0 20.6343 20.0039 0 49.7232 0C79.4426 0 99.4465 20.6343 99.4465 55.2264V55.5353C99.4465 90.1274 79.4426 110.762 49.7232 110.762C20.0039 110.762 0 90.1274 0 55.5353ZM63.0983 55.5353V55.2264C63.0983 31.556 58.2405 23.0658 49.7102 23.0658C41.1799 23.0658 36.3222 31.556 36.3222 55.2264V55.5353C36.3222 79.2057 41.1799 87.7093 49.7102 87.7093C58.2405 87.7093 63.0983 79.2057 63.0983 55.5353Z" fill="white" />
+<path id="Vector_4" transform="translate(644.781 49.1396)" d="M0 0H34.8636V78.8967H76.1998V106.208H0V0Z" fill="white" />
+<path id="Vector_5" transform="translate(569.48 49.1396)" d="M0 0H77.5152V24.8794H34.8636V39.6028H70.8993V64.1867H34.8636V81.3282H77.5152V106.208H0V0Z" fill="white" />
+<path id="Vector_6" transform="translate(476.652 46.8711)" d="M68.9979 94.6814C64.5829 105.455 55.6098 110.762 42.2218 110.762C18.6886 110.762 0 93.0156 0 55.5353V55.2264C0 22.3001 18.2327 0 50.5958 0C78.4007 0 92.5181 11.8352 95.3181 33.5308L64.5699 36.7146C63.2415 27.9154 58.5401 23.2136 51.3382 23.2136C41.3362 23.2136 36.3353 30.6425 36.3353 55.2264V55.5353C36.3353 80.267 40.8934 87.5481 51.6377 87.5481C59.1392 87.5481 63.9969 81.785 63.9969 72.3813V71.9246H48.6944V48.1064H96.2037V108.491H70.8993L68.9848 94.6814H68.9979Z" fill="white" />
+<path id="Vector_7" transform="translate(387.977 49.1396)" d="M0 106.221V0H31.9203L62.0694 48.711V0H93.1042V106.208H62.955L31.0347 54.6218V106.208H0V106.221Z" fill="white" />
+<path id="Vector_8" transform="translate(289.125 49.1523)" d="M65.4555 88.1526H35.4496L30.8915 106.208H0L31.3342 0H74.8714L106.206 106.208H70.0267L65.4685 88.1526H65.4555ZM50.4526 29.5812L41.6227 64.321H59.2694L50.4396 29.5812H50.4526Z" fill="white" />
+<path id="Vector_9" transform="translate(205.438 49.1396)" d="M42.8078 70.111H34.8636V106.221H0V0H49.4237C78.7003 0 91.7888 14.1055 91.7888 35.0488C91.7888 47.7975 86.2017 56.5966 73.6993 62.5075L96.2037 106.208H59.4257L42.8078 70.0976V70.111ZM34.8636 46.884H43.1074C51.9372 46.884 55.4666 43.5524 55.4666 35.0488C55.4666 26.5452 51.9372 23.2136 43.1074 23.2136H34.8636V46.884Z" fill="white" />
+<path id="Vector_10" transform="translate(120 49.1411)" d="M66.2676 26.8591V106.067H31.2578V26.8591C15 26.8591 15.5017 26.8591 3.67322e-09 26.8591C7.5 26.8615 7.5 26.8615 3.67322e-09 26.8591C-1.13463e-05 18.4088 0.0262841 4 0.0274652 0L96.5078 5.18113e-05V26.8591H66.2676Z" fill="white" />
+<g id="S_Logo">
+<path id="Vector_21" transform="translate(42.1562 38.0952)" d="M33.2878 80.858C34.2906 89.5497 41.9092 94.5068 53.3307 94.5068C64.7522 94.5068 67.969 89.9527 67.969 86.2315C67.969 81.8924 65.169 79.2057 57.5373 77.1369L34.4859 71.1454C12.6327 65.5569 2.40933 53.7755 2.40933 35.9891C2.40933 15.516 17.842 0 48.9288 0C77.8017 0 94.8493 13.4472 97.0502 37.843H63.7625C62.955 29.3663 56.3391 25.0137 47.7177 25.0137C39.0962 25.0137 35.085 28.5334 35.085 33.074C35.085 36.9967 37.898 39.6969 45.7121 41.7657L68.3727 47.7706C89.6269 53.5605 100.658 64.321 100.658 82.7253C100.658 103.816 84.8213 119.534 51.5335 119.534C18.2458 119.534 1.0028 102.782 0 80.858H33.2878Z" fill="white" />
+<rect id="Right" transform="translate(977)" width="23" height="196" fill="white" />
+<rect id="Left" width="23" height="196" fill="white" />
+<rect id="Bottom" transform="matrix(0 1 -1 0 187 173)" width="23" height="187" fill="white" />
+<rect id="Top" transform="matrix(0 1 -1 0 187 0)" width="23" height="187" fill="white" />
+</g>
+</g>
+</g>
+</a>
+<defs>
+<clipPath id="clip0_5364_774">
+<rect width="1000" height="196" fill="white" />
+</clipPath>
+</defs>
+<script>
+  const svg = document.documentElement;
+
+  svg.addEventListener('mouseenter', () =&gt; {
+    document.getAnimations().forEach(a =&gt; {
+      a.playbackRate = 1;
+      a.play();
+    });
+  });
+
+  svg.addEventListener('mouseleave', () =&gt; {
+    document.getAnimations().forEach(a =&gt; {
+      a.playbackRate = -1;
+      a.play();
+    });
+  });
+</script>
+</svg>
